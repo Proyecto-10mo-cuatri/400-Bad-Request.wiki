@@ -6,6 +6,8 @@ Por lo pronto, aquí les dejo los usuarios de todos en GitHub para que nos tenga
 
 👩 Lau → [LauraGC-R](https://github.com/LauraGC-R)
 
+👩 Liz→ [LizG-Dev](https://github.com/LizG-Dev)
+
 👩 Dana → [QuesoPanelaXD](https://github.com/QuesoPanelaXD)
 
 👨 Juan → [ADOLFO-DEV](https://github.com/ADOLFO-DEV)
